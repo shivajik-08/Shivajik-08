@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Shivaji Kurahatti 👋
 
-<!--
-**shivajik-08/Shivajik-08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BCA Student | Python Developer | Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 BCA Final Year Student
+- 💻 Interested in Software Development
+- 🐍 Learning Python Programming
+- 🔐 Interested in Cybersecurity
+- 🌱 Improving my technical skills
+- 🎯 Aspiring Software Engineer
+
+## 🛠️ Technical Skills
+
+- Python
+- Java
+- HTML
+- CSS
+- JavaScript
+- MongoDB
+- React
+- Git & GitHub
+- Cybersecurity Fundamentals
+
+## 🚀 Projects
+
+- Crop Price Prediction using Machine Learning
+- Plant Disease Detection using CNN
+- ShopNest – MERN Stack E-Commerce
+- Digital Smart Coupon Converter
+
+## 📜 Certifications
+
+- Infosys Springboard – Fundamentals of Information Security
+- Cybersecurity Job Simulation – Deloitte
+
+## 🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/shivaji-k-869523401
+
+---
+⭐ Thank you for visiting my profile!
